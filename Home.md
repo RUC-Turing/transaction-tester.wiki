@@ -1,1 +1,1 @@
-Welcome to the transaction-tester wiki!
+请阅读[实验要求](https://github.com/RUC-Turing/transaction-tester/wiki/%E5%B9%B6%E5%8F%91%E6%8E%A7%E5%88%B6%E7%AE%97%E6%B3%95%E5%AE%9E%E9%AA%8C)。
